@@ -13,5 +13,5 @@
     A pixel photo of me
   </summary>
   
-  ![It's me](Me.jpg)
+  ![It's me](Me.png)
 </details>
