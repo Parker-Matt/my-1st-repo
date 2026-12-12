@@ -12,5 +12,5 @@
   <summary>
     A pixel photo of me
   </summary>
-  
+  ![It's me](me.jpg)
 </details>
