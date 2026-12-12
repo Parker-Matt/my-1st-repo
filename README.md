@@ -2,7 +2,7 @@
 
 # About me
 
-![A banner](https://giphy.com/gifs/eye-TDOyE7cOcuvaBUepyR)
+![A banner](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExemRlNXc5dTZnMjgya3QyODZrNnFycnB2NXIxNDQ5aGM0NHB2YmQzZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TDOyE7cOcuvaBUepyR/giphy.gif)
 
 ## Who am I?
 >Hello, I'm **Matty** and I've worked for **Lincolnshire Police** for over 5 years in various roles within the Digital and Data Directorate. My most recent roles being System Configuration Specialist and currently as a Solutions Analyst.
