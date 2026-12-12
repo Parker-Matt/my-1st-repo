@@ -2,7 +2,7 @@
 
 **About me**
 ```
-pythin
+python
 colors = [Fore.RED, Fore.YELLOW, Fore.GREEN, Fore.BLUE, Fore.MAGENTA]
 text = "Hello, I'm Matty and I've worked for Lincolnshire Police for over 5 years in various roles within the Digital and Data Directorate. My most recent roles being System Configuration Specialist and currently as a Solutions Analyst.
  
